@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Breach detected</title>
+</head>
+
+<body>
+    <!-- <img src="https://fps-holisol.s3.ap-south-1.amazonaws.com/images/public/file-1687330792938-270817346.png"
+        width="80px" alt="holisol logo"> -->
+
+    <p> Hi, a new breach is detected at <%= location %> </p>
+    <table style="border: 1px solid black;border-collapse: collapse">
+        <tr>
+            <th style="border: 1px solid black; text-align:left;padding-left: 16px; ">Details: </th>
+        </tr>
+
+    <tr>
+        <td style="border: 1px solid black; padding-left: 16px; padding-right: 16px">
+           Name:  <%= user %> 
+        </td>
+    </tr><tr>
+        <td style="border: 1px solid black; padding-left: 16px; padding-right: 16px">
+           Employee Code: <%= employee_code %>
+        </td>
+    </tr>
+    <tr>
+        <td style="border: 1px solid black; padding-left: 16px; padding-right: 16px">
+           Last seen Near: <%= reader %> at <%= date %>
+            <%= time %>
+        </td>
+    </tr>
+    <tr>
+        <td style="border: 1px solid black; padding-left: 16px; padding-right: 16px">
+            <%= type_of_breach %> <br> <%= description %>
+        </td>
+    </tr><tr>
+        <td style="border: 1px solid black; padding-left: 16px; padding-right: 16px">
+            
+        </td>
+    </tr>
+            
+            
+
+    </table>
+    <p>
+        Please take the necessary action.
+    </p>
+    
+</body>
+
+</html>
